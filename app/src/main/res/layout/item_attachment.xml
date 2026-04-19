@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:background="?android:attr/editTextBackground"
+    android:layout_marginBottom="4dp">
+
+    <ImageView
+        android:id="@+id/attachment_icon"
+        android:layout_width="@dimen/ItemAttachmentIconSize"
+        android:layout_height="25dp"
+        android:layout_marginEnd="8dp"
+        android:src="@drawable/ic_file" />
+
+    <TextView
+        android:id="@+id/attachment_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Image"
+        android:textSize="@dimen/ItemAttachmentTextSize"
+        android:layout_gravity="bottom"
+        android:textColor="@color/dark_brown" />
+
+    <ImageView
+        android:id="@+id/delete_attachment_icon"
+        android:layout_width="@dimen/ItemAttachmentIconSize"
+        android:layout_height="25dp"
+        android:layout_marginEnd="8dp"
+        android:src="@drawable/ic_delete" />
+
+    <ImageView
+        android:id="@+id/edit_attachment_icon"
+        android:layout_width="@dimen/ItemAttachmentIconSize"
+        android:layout_height="25dp"
+        android:layout_marginEnd="8dp"
+        android:src="@drawable/ic_edit1" />
+</LinearLayout>

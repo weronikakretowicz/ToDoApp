@@ -1,0 +1,85 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+<!--    <style name="Base.Theme.ToDoApp" parent="Theme.AppCompat.NoActionBar">-->
+<!--        <item name="android:windowBackground">@color/white</item>-->
+<!--        <item name="android:colorButtonNormal">@color/medium_brown</item>-->
+<!--        <item name="android:actionMenuTextColor">@color/dark_brown</item>-->
+
+<!--    </style>-->
+<!--    "Theme.Material3.Light.NoActionBar"-->
+    <style name="Base.Theme.ToDoApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/white</item>
+<!--        <item name="android:textColorLink">@color/white</item>-->
+        <item name="android:textColorHighlight">@color/white</item>
+        <item name="android:textColorHighlightInverse">@color/white</item>
+        <item name="android:colorBackground">@color/white</item>
+        <item name="android:colorButtonNormal">@color/medium_brown</item>
+        <item name="android:actionMenuTextColor">@color/dark_brown</item>
+
+        <!-- Customize Material3 colors -->
+        <item name="colorPrimary">@color/medium_brown</item>
+<!--        <item name="colorPrimaryFixed">@color/white</item>-->
+<!--        <item name="colorPrimaryDark">@color/white</item>-->
+        <item name="colorPrimaryContainer">@color/dark_brown</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorPrimaryVariant">@color/dark_brown</item>
+<!--        <item name="colorOnPrimary">@color/white</item>-->
+<!--        <item name="colorPrimaryFixedDim">@color/white</item>-->
+<!--        <item name="colorPrimaryInverse">@color/white</item>-->
+
+        <item name="colorSecondary">@color/medium_brown</item>
+        <item name="colorSecondaryVariant">@color/dark_brown</item>
+<!--        <item name="colorOnSecondary">@color/white</item>-->
+<!--        <item name="colorSecondaryFixed">@color/white</item>-->
+<!--        <item name="colorSecondaryFixedDim">@color/white</item>-->
+
+
+<!--        <item name="colorSurface">@color/white</item>-->
+<!--        <item name="colorOnSurfaceVariant">@color/white</item>-->
+        <item name="colorOnSurface">@color/dark_brown</item>
+<!--        <item name="colorSurfaceBright">@color/white</item>-->
+<!--        <item name="colorSurfaceContainer">@color/white</item>-->
+<!--        <item name="colorSurfaceContainerHigh">@color/white</item>-->
+<!--        <item name="colorSurfaceContainerHighest">@color/white</item>-->
+<!--        <item name="colorSurfaceContainerLow">@color/white</item>-->
+<!--        <item name="colorSurfaceContainerLowest">@color/white</item>-->
+<!--        <item name="colorSurfaceInverse">@color/white</item>-->
+
+        <item name="colorOnBackground">@color/dark_brown</item>
+<!--        <item name="textColorAlertDialogListItem">@color/white</item>-->
+
+<!--        <item name="colorTertiary">@color/white</item>-->
+<!--        <item name="colorOnTertiary">@color/white</item>-->
+<!--        <item name="colorTertiaryContainer">@color/white</item>-->
+<!--        <item name="colorOnTertiaryContainer">@color/white</item>-->
+<!--        <item name="colorTertiaryFixed">@color/white</item>-->
+<!--        <item name="colorTertiaryFixedDim">@color/white</item>-->
+
+
+        <!-- Customize FloatingActionButton -->
+        <item name="colorAccent">@color/medium_brown</item>
+    </style>
+
+    <style name="Theme.ToDoApp" parent="Base.Theme.ToDoApp" />
+
+    <!-- Custom DatePicker style -->
+<!--    <style name="CustomDatePickerStyle" parent="Widget.Material.DatePicker">-->
+<!--        <item name="android:headerBackground">@color/datePickerHeaderBackground</item>-->
+<!--        <item name="android:headerTextColor">@color/datePickerHeaderText</item>-->
+<!--        <item name="android:dayOfMonthBackgroundColor">@color/datePickerBackground</item>-->
+<!--        <item name="android:dayOfMonthTextColor">@color/datePickerText</item>-->
+<!--        <item name="android:selectedDateVerticalBar">@color/datePickerSelectedDayBackground</item>-->
+<!--        <item name="android:selectedDateTextColor">@color/datePickerSelectedDayText</item>-->
+<!--        <item name="android:datePickerDialogTheme">@style/CustomDatePickerDialogTheme</item>-->
+<!--    </style>-->
+
+    <!-- Custom DatePicker dialog theme -->
+<!--    <style name="CustomDatePickerDialogTheme" parent="Theme.Material3.Light.Dialog">-->
+<!--        <item name="colorAccent">@color/datePickerHeaderBackground</item>-->
+<!--        <item name="android:textColorPrimary">@color/datePickerHeaderText</item>-->
+<!--        <item name="android:background">@color/datePickerBackground</item>-->
+<!--        <item name="android:textColor">@color/datePickerText</item>-->
+<!--        <item name="android:buttonBarButtonStyle">@style/Widget.AppCompat.Button.Borderless</item>-->
+<!--    </style>-->
+
+</resources>

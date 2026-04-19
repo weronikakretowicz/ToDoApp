@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".activities.MainActivity">
+
+    <LinearLayout
+        android:id="@+id/topPanel"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/MainActivityTopPanelHeight"
+        android:orientation="horizontal"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="15dp">
+
+        <EditText
+            android:id="@+id/search_field"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:drawableStart="@drawable/ic_search"
+            android:drawablePadding="5dp"
+            android:hint="@string/search_hint"
+            android:inputType="text"
+            android:textSize="@dimen/MainActivityTextSize"
+            android:paddingStart="8dp"
+            android:layout_marginStart="15dp"
+            android:textColorHint="@color/dark_brown"
+            android:textColor="@color/dark_brown"/>
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/buttonSettings"
+        android:layout_width="@dimen/iconSizeMainActivity"
+        android:layout_height="@dimen/iconSizeMainActivity"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="22dp"
+        android:layout_marginEnd="15dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_settings" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:clipToPadding="false"
+        android:layout_below="@id/topPanel"
+        android:layout_above="@+id/fab" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab"
+        android:layout_width="@dimen/MainActivityAddTaskButton"
+        android:layout_height="@dimen/MainActivityAddTaskButton"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="16dp"
+        android:clickable="true"
+
+        android:contentDescription="@string/add_task"
+        android:tint="@color/white"
+        android:src="@drawable/ic_add_wh"
+        android:focusable="true" />
+
+</RelativeLayout>

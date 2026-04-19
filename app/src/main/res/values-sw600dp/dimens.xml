@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--NewTaskActivity-->
+    <dimen name="textTitleSize">48sp</dimen>
+    <dimen name="textSize">32sp</dimen>
+    <dimen name="checkBoxTextSize">28sp</dimen>
+    <dimen name="NewTaskMarginBottomSize">36dp</dimen>
+    <dimen name="NewTaskMarginBottomElementSize">8dp</dimen>
+    <dimen name="checkBoxTopMarginSize">25dp</dimen>
+    <dimen name="settings_icon_size">54dp</dimen>
+    <dimen name="bottomMarginSize">24dp</dimen>
+    <dimen name="NewTaskMainMarginBottomSize">40dp</dimen>
+    <dimen name="spinner_text_size">28sp</dimen>
+    <dimen name="spinner_element_text_size">28sp</dimen>
+
+    <!--    MainActivity-->
+    <dimen name="MainActivityTextSize">44sp</dimen>
+    <dimen name="MainActivityTopPanelHeight">90dp</dimen>
+    <dimen name="MainActivityAddTaskButton">140dp</dimen>
+    <dimen name="iconSizeMainActivity">44dp</dimen>
+
+    <!--    TaskItem-->
+    <dimen name="TaskItemTitleTextSize">32sp</dimen>
+    <dimen name="TaskItemIconSize">48dp</dimen>
+    <dimen name="TaskItemDescriptionTextSize">28sp</dimen>
+    <dimen name="TaskItemTextSize">24sp</dimen>
+
+    <!--    ItemAttachment-->
+    <dimen name="ItemAttachmentIconSize">50dp</dimen>
+    <dimen name="ItemAttachmentTextSize">32sp</dimen>
+
+</resources>

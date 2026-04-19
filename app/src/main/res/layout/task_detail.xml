@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <ImageView
+                android:id="@+id/left_arrow"
+                android:layout_width="@dimen/settings_icon_size"
+                android:layout_height="@dimen/settings_icon_size"
+                android:src="@drawable/ic_left_arrow"
+                android:layout_gravity="center_vertical"
+                />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/button_delete_task"
+                android:layout_width="@dimen/settings_icon_size"
+                android:layout_height="@dimen/settings_icon_size"
+                android:layout_gravity="end|center_vertical"
+                android:src="@drawable/ic_trash"
+                android:layout_marginEnd="10dp"/>
+
+            <ImageView
+                android:id="@+id/button_add_attachment"
+                android:layout_width="@dimen/settings_icon_size"
+                android:layout_height="@dimen/settings_icon_size"
+                android:layout_gravity="end|center_vertical"
+                android:src="@drawable/ic_add_attachment" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/task_details"
+            android:textColor="@color/dark_brown"
+            android:textSize="@dimen/textTitleSize"
+            android:textStyle="bold"
+            android:layout_marginBottom="@dimen/NewTaskMarginBottomSize" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Title"
+            android:textStyle="bold"
+            android:textSize="@dimen/textSize"
+            android:textColor="@color/dark_brown"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/edit_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/title"
+            android:textColor="@color/dark_brown"
+            android:textSize="@dimen/textSize"
+            android:padding="12dp"
+            android:layout_marginBottom="@dimen/bottomMarginSize"
+            android:inputType="text" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:textSize="@dimen/textSize"
+            android:textStyle="bold"
+            android:textColor="@color/dark_brown"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/edit_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/description"
+            android:textColor="@color/dark_brown"
+            android:inputType="textMultiLine"
+            android:minLines="1"
+            android:textSize="@dimen/textSize"
+            android:background="?android:attr/editTextBackground"
+            android:padding="12dp"
+            android:layout_marginBottom="@dimen/bottomMarginSize" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Creation Time"
+            android:textSize="@dimen/textSize"
+            android:textStyle="bold"
+            android:textColor="@color/dark_brown"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/creation_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/textSize"
+            android:textColor="@color/dark_brown"
+            android:background="?android:attr/editTextBackground"
+            android:padding="12dp"
+            android:layout_marginBottom="@dimen/bottomMarginSize" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Due Time"
+            android:textStyle="bold"
+            android:textSize="@dimen/textSize"
+            android:textColor="@color/dark_brown"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/edit_due_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. 2023-06-16 14:00"
+            android:textSize="16sp"
+            android:clickable="true"
+            android:focusable="false"
+            android:inputType="none"
+            android:textColor="@color/dark_brown"
+            android:padding="12dp"
+            android:layout_marginBottom="@dimen/bottomMarginSize" />
+
+        <CheckBox
+            android:id="@+id/edit_notification_enabled"
+            android:layout_width="wrap_content"
+            android:textStyle="bold"
+            android:layout_height="wrap_content"
+            android:textColor="@color/dark_brown"
+            android:text="@string/notification_enabled"
+            android:textSize="@dimen/checkBoxTextSize"
+            android:layout_marginTop="@dimen/checkBoxTopMarginSize" />
+
+        <CheckBox
+            android:id="@+id/edit_is_completed"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textColor="@color/dark_brown"
+            android:text="@string/is_completed"
+            android:textSize="@dimen/checkBoxTextSize"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Category"
+            android:textStyle="bold"
+            android:textSize="@dimen/textSize"
+            android:textColor="@color/dark_brown"
+            android:layout_marginBottom="4dp"
+            android:layout_marginTop="24dp"/>
+
+        <Spinner
+            android:id="@+id/edit_category"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp" />
+
+
+        <LinearLayout
+            android:id="@+id/attachments_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginBottom="16dp">
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/button_save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/dark_brown"
+            android:text="@string/save" />
+    </LinearLayout>
+</ScrollView>

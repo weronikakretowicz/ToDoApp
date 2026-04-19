@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="burgundia">#A1001E</color>
+
+    <color name="beige">#F8F4E1</color>
+    <color name="light_brown">#AF8F6F</color>
+    <color name="medium_brown">#74512D</color>
+    <color name="dark_brown">#3D2409</color>
+
+    <color name="colorPrimary">#3D2409</color>
+    <color name="colorPrimaryDark">#3D2409</color>
+    <color name="colorAccent">#74512D</color>
+    <color name="datePickerBackground">#FFFFFF</color>
+    <color name="datePickerText">#3D2409</color>
+    <color name="datePickerHeaderBackground">#3D2409</color>
+    <color name="datePickerHeaderText">#FFFFFF</color>
+    <color name="datePickerSelectedDayBackground">#3D2409</color>
+    <color name="datePickerSelectedDayText">#FFFFFF</color>
+    <color name="datePickerCurrentDayText">#74512D</color>
+    <color name="datePickerTitleText">#3D2409</color>
+
+</resources>

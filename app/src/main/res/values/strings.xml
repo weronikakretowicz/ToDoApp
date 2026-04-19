@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">ToDoApp</string>
+    <string name="add_task">Add Task</string>
+    <string name="search_hint">Search tasks...</string>
+    <string name="task_details">Task Details</string>
+    <string name="title">Enter Title</string>
+    <string name="description">Enter Description</string>
+    <string name="due_time_hint">Due Time</string>
+    <string name="notification_enabled">Notification Enabled</string>
+    <string name="is_completed">Is Completed</string>
+    <string name="save">Save</string>
+    <string name="settings">Settings</string>
+    <string name="hide_completed_tasks">Hide Completed Tasks</string>
+    <string name="notification_time">Notification Time (minutes before due)</string>
+    <string name="notification_time_hint">e.g. 10</string>
+    <string name="select_categories">Select Categories</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="add_attachment">Add Attachment</string>
+    <string name="attachments">Attachments\n</string>
+    <string name="creation_time">Creation time\n</string>
+    <string name="due_time">Due time\n</string>
+
+    <string-array name="spinner_elements">
+        <item>"Studies"</item>
+        <item>"House"</item>
+        <item>"Shopping"</item>
+        <item>"Personal"</item>
+        <item>"Travel"</item>
+        <item>"Finance"</item>
+    </string-array>
+</resources>

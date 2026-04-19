@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".activities.NewTaskActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/NewTaskMainMarginBottomSize"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/left_arrow"
+                android:layout_width="@dimen/settings_icon_size"
+                android:layout_height="@dimen/settings_icon_size"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/ic_left_arrow" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/button_add_attachment"
+                android:layout_width="@dimen/settings_icon_size"
+                android:layout_height="@dimen/settings_icon_size"
+                android:layout_gravity="end|center_vertical"
+                android:src="@drawable/ic_add_attachment" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/NewTaskMarginBottomSize"
+            android:text="New Task"
+            android:textColor="@color/dark_brown"
+            android:textSize="@dimen/textTitleSize"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/NewTaskMarginBottomElementSize"
+            android:text="Title"
+            android:textColor="@color/dark_brown"
+            android:textSize="@dimen/textSize"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edit_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/bottomMarginSize"
+            android:hint="@string/title"
+            android:inputType="text"
+            android:padding="12dp"
+            android:textColor="@color/dark_brown"
+            android:textColorHint="@color/dark_brown"
+            android:textSize="@dimen/textSize" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/NewTaskMarginBottomElementSize"
+            android:text="Description"
+            android:textColor="@color/dark_brown"
+            android:textSize="@dimen/textSize"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edit_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/bottomMarginSize"
+            android:background="?android:attr/editTextBackground"
+            android:hint="@string/description"
+            android:inputType="textMultiLine"
+            android:minLines="1"
+            android:padding="12dp"
+            android:textColor="@color/dark_brown"
+            android:textColorHint="@color/dark_brown"
+            android:textSize="@dimen/textSize" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/NewTaskMarginBottomElementSize"
+            android:text="Due Time"
+            android:textColor="@color/dark_brown"
+            android:textSize="@dimen/textSize"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edit_due_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/bottomMarginSize"
+            android:clickable="true"
+            android:focusable="false"
+            android:hint="Select Due Time"
+            android:inputType="none"
+            android:padding="12dp"
+            android:textColor="@color/dark_brown"
+            android:textColorHint="@color/dark_brown"
+            android:textSize="@dimen/textSize" />
+
+        <CheckBox
+            android:id="@+id/edit_notification_enabled"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/checkBoxTopMarginSize"
+            android:layout_marginBottom="@dimen/bottomMarginSize"
+            android:text="@string/notification_enabled"
+            android:textColor="@color/dark_brown"
+            android:textSize="@dimen/checkBoxTextSize"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/checkBoxTopMarginSize"
+            android:layout_marginBottom="@dimen/NewTaskMarginBottomElementSize"
+            android:text="Category"
+            android:textColor="@color/dark_brown"
+            android:textSize="@dimen/textSize"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/edit_category"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/bottomMarginSize" />
+
+        <LinearLayout
+            android:id="@+id/attachments_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:orientation="vertical"
+            android:visibility="gone"></LinearLayout>
+
+
+        <Button
+            android:id="@+id/button_save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/dark_brown"
+            android:text="@string/save"
+            android:textColor="@color/white"
+            android:textSize="@dimen/textSize" />
+    </LinearLayout>
+</ScrollView>
